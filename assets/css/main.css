@@ -512,25 +512,25 @@
 .pv-intranet {
   background:
     linear-gradient(135deg, rgba(18, 16, 42, 0.85), rgba(45, 27, 110, 0.78)),
-    url('/assets/images/intranet.png') center / cover no-repeat;
+    url('../images/intranet.png') center / cover no-repeat;
 }
 
 .pv-gesture {
   background:
     linear-gradient(135deg, rgba(26, 10, 46, 0.85), rgba(91, 31, 168, 0.78)),
-    url('/assets/images/columna.jpeg') center / cover no-repeat;
+    url('../images/columna.jpeg') center / cover no-repeat;
 }
 
 .pv-store {
   background:
     linear-gradient(135deg, rgba(6, 18, 36, 0.85), rgba(3, 90, 160, 0.75)),
-    url('/assets/images/tienda.png') center / cover no-repeat;
+    url('../images/tienda.png') center / cover no-repeat;
 }
 
 .pv-web {
   background:
     linear-gradient(135deg, rgba(15, 10, 42, 0.85), rgba(55, 48, 163, 0.78)),
-    url('/assets/images/web_institucional.png') center / cover no-repeat;
+    url('../images/web_institucional.png') center / cover no-repeat;
 }
 
 .proj-body {
