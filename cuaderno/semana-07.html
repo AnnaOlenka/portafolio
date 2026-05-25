@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 07 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/shared.css">
+  <link rel="stylesheet" href="/assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="/index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html#inicio">Inicio</a>
+      <a href="/index.html#perfil">Perfil</a>
+      <a href="/index.html#trayectoria">Trayectoria</a>
+      <a href="/index.html#proyectos">Proyectos</a>
+      <a href="/cuaderno/index.html">Cuaderno</a>
+      <a href="/index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 07</p>
+      <h1 class="page-title">Hooks en React</h1>
+      <p>Gestión del estado, efectos secundarios y lógica reutilizable en componentes funcionales mediante hooks nativos y personalizados.</p>
+      <a class="back-link" href="/cuaderno/index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
+
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos con mis propias palabras</h2>
+          <ul class="topics-list">
+            <li>Se estudió useState, el hook fundamental para declarar variables de estado en un componente funcional que, al actualizarse, provocan un re-render de la interfaz.</li>
+            <li>Se aprendió useEffect para ejecutar efectos secundarios como peticiones de datos, suscripciones a eventos o sincronización con recursos externos, según las dependencias indicadas.</li>
+            <li>Se utilizó useContext para acceder a un contexto global sin necesidad de pasar props manualmente por cada nivel del árbol de componentes.</li>
+            <li>Se trabajó con useRef para obtener una referencia directa a un elemento del DOM o para conservar un valor mutable que no provoque re-renders al cambiar.</li>
+            <li>Se conoció useReducer como alternativa a useState cuando el estado es complejo o requiere múltiples transiciones, usando el patrón acción–reductor similar a Redux.</li>
+            <li>Se aprendió useCallback para memorizar una función y evitar que se recree en cada render, útil cuando esa función se pasa como prop a componentes hijos optimizados.</li>
+            <li>Se estudió useMemo para memorizar el resultado de un cálculo costoso y recalcularlo solo cuando sus dependencias cambian, mejorando el rendimiento.</li>
+            <li>Se crearon hooks personalizados para extraer lógica repetida de los componentes y encapsularla en una función reutilizable con su propio estado y efectos.</li>
+            <li>Se realizó la Evaluación de Logro 01 como verificación del aprendizaje acumulado en las primeras semanas del curso.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-pink">useState</span>
+            <span class="tag-pink">useEffect</span>
+            <span class="tag-pink">useContext</span>
+            <span class="tag-pink">useRef</span>
+            <span class="tag-orange">useReducer</span>
+            <span class="tag-orange">useCallback</span>
+            <span class="tag-orange">useMemo</span>
+            <span class="tag-cyan">Hooks personalizados</span>
+            <span class="tag-yellow">Evaluación de Logro 01</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <div class="lab-link-list">
+            <a class="lab-pdf-card" href="https://drive.google.com/file/d/12FQU87YppyII7prUbkF0cggX1CNC5x9c/view?usp=sharing" target="_blank" rel="noreferrer">
+              <span class="material-symbols-outlined">picture_as_pdf</span>
+              <div>
+                <strong>Práctica 07-01</strong>
+                <p>useState, useEffect, useContext, useReducer y Hooks Personalizados</p>
+              </div>
+              <span class="material-symbols-outlined">open_in_new</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Los hooks son lo que hace verdaderamente poderosos a los componentes funcionales de React. Antes de conocerlos, la gestión del estado y los efectos secundarios parecían complejos, pero al usarlos en práctica se vuelven intuitivos y claros. useState y useEffect son los más usados en el día a día, pero conocer el resto amplía mucho la capacidad de escribir componentes eficientes.</p>
+        <p>Crear hooks personalizados fue especialmente interesante porque permitió ver cómo se puede encapsular lógica de negocio reutilizable, manteniendo los componentes limpios. La Evaluación de Logro 01 fue un buen momento para consolidar y conectar todo lo aprendido hasta ahora en un solo ejercicio integrador.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 07</p></footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

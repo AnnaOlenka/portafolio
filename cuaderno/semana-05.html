@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 05 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/shared.css">
+  <link rel="stylesheet" href="/assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="/index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html#inicio">Inicio</a>
+      <a href="/index.html#perfil">Perfil</a>
+      <a href="/index.html#trayectoria">Trayectoria</a>
+      <a href="/index.html#proyectos">Proyectos</a>
+      <a href="/cuaderno/index.html">Cuaderno</a>
+      <a href="/index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 05</p>
+      <h1 class="page-title">Framework JS – React</h1>
+      <p>Introducción al desarrollo basado en componentes con React, gestión de estilos y paso de datos entre componentes.</p>
+      <a class="back-link" href="/cuaderno/index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
+
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos con mis propias palabras</h2>
+          <ul class="topics-list">
+            <li>Se aprendió cómo funciona un framework JavaScript del lado del cliente mediante el modelo Client Side Rendering, donde el navegador genera las vistas dinámicamente.</li>
+            <li>Se comprendió que en CSR el servidor entrega un HTML mínimo y es el JavaScript quien construye la interfaz en el navegador, lo que permite experiencias más fluidas.</li>
+            <li>Se conocieron herramientas de gestión de dependencias como npm y yarn, y herramientas de creación de proyectos como Vite y Create React App.</li>
+            <li>Se estudió el desarrollo basado en componentes: la interfaz se divide en piezas independientes y reutilizables, cada una con su propia lógica y presentación.</li>
+            <li>Se aprendió JSX, una sintaxis que combina JavaScript y HTML para describir la estructura visual de un componente de forma declarativa.</li>
+            <li>Se trabajó con props para pasar datos desde un componente padre hacia un componente hijo, permitiendo que los componentes sean dinámicos y reutilizables.</li>
+            <li>Se usó children para insertar contenido variable dentro de un componente desde el lugar donde se invoca, como si fuera un "hueco" personalizable.</li>
+            <li>Se aplicaron estilos inline en JSX usando objetos JavaScript, lo que permite estilos dinámicos pero más verbosos.</li>
+            <li>Se importaron hojas de estilo externas (.css) directamente en los archivos de componentes para aplicar estilos de forma global.</li>
+            <li>Se estudiaron CSS Modules, que encapsulan los estilos por componente y evitan conflictos de nombres de clases entre distintas partes de la app.</li>
+            <li>Se conocieron los Styled Components como solución de CSS-in-JS que permite escribir estilos dentro del archivo JavaScript con soporte para lógica dinámica.</li>
+            <li>Se integró Tailwind CSS dentro de un proyecto React como alternativa de utilidades para estilizar los componentes sin salir del JSX.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-pink">React</span>
+            <span class="tag-pink">JSX</span>
+            <span class="tag-pink">Props</span>
+            <span class="tag-pink">Componentes</span>
+            <span class="tag-yellow">Vite</span>
+            <span class="tag-purple">CSS Modules</span>
+            <span class="tag-purple">Styled Components</span>
+            <span class="tag-cyan">Client Side Rendering</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <div class="lab-link-list">
+            <a class="lab-pdf-card" href="https://drive.google.com/file/d/1t3NvzafvhY4UJfXseSZHx3xjD26Weas6/view?usp=sharing" target="_blank" rel="noreferrer">
+              <span class="material-symbols-outlined">picture_as_pdf</span>
+              <div>
+                <strong>Práctica 05-01</strong>
+                <p>React, CSR, JSX, Props & Children y Estilos</p>
+              </div>
+              <span class="material-symbols-outlined">open_in_new</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Esta semana fue un punto de inflexión en el curso. Pasar de HTML y CSS a trabajar con React implicó adoptar una nueva forma de pensar el desarrollo web: en lugar de páginas, se piensa en componentes reutilizables con su propia lógica. JSX resultó natural una vez comprendida la idea de combinar estructura y comportamiento en un mismo lugar.</p>
+        <p>Entender las distintas formas de aplicar estilos en React fue útil para ver que no hay una única solución correcta, sino que cada enfoque tiene ventajas según el proyecto. CSS Modules me pareció especialmente práctico para evitar conflictos y mantener los estilos organizados por componente.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 05</p></footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

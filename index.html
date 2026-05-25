@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anna Olenka Calderon · Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/shared.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="#inicio">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#inicio">Inicio</a>
+      <a href="#perfil">Perfil</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="/cuaderno/index.html">Cuaderno</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-inner">
+
+      <div class="hero-left">
+        <h2 class="hero-role">Desarrolladora Full Stack</h2>
+        <h1 class="hero-name">Anna Olenka<br>Calderon Leiva</h1>
+        <p class="hero-desc">
+          Transformo ideas en soluciones digitales funcionales. Combino lógica de
+          ingeniería con diseño centrado en el usuario para construir experiencias
+          web que resuelven problemas reales.
+        </p>
+        <div class="hero-ctas">
+          <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn-ghost">Contáctame</a>
+          <a href="https://github.com/AnnaOlenka" class="btn-ghost" target="_blank" rel="noreferrer" style="gap:8px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Código decorativo -->
+      <div class="hero-code" aria-hidden="true">
+        <div class="hc-bar">
+          <div class="hc-dots">
+            <span class="hc-dot"></span>
+            <span class="hc-dot"></span>
+            <span class="hc-dot"></span>
+          </div>
+          <span class="hc-filename">portfolio.js</span>
+        </div>
+        <div class="hc-body">
+          <div class="hc-line"><span class="hc-ln">1</span><span class="hc-kw">const</span><span class="hc-var"> developer</span> = {</div>
+          <div class="hc-line"><span class="hc-ln">2</span>  <span class="hc-key">name</span>: <span class="hc-str">"Anna Olenka"</span>,</div>
+          <div class="hc-line"><span class="hc-ln">3</span>  <span class="hc-key">role</span>: <span class="hc-str">"Full Stack Dev"</span>,</div>
+          <div class="hc-line"><span class="hc-ln">4</span>  <span class="hc-key">stack</span>: [</div>
+          <div class="hc-line"><span class="hc-ln">5</span>    <span class="hc-str">"React"</span>, <span class="hc-str">"JavaScript"</span>,</div>
+          <div class="hc-line"><span class="hc-ln">6</span>    <span class="hc-str">"Python"</span>, <span class="hc-str">"Node.js"</span>,</div>
+          <div class="hc-line"><span class="hc-ln">7</span>  ],</div>
+          <div class="hc-line"><span class="hc-ln">8</span>  <span class="hc-key">university</span>: <span class="hc-str">"UNCP"</span>,</div>
+          <div class="hc-line hc-highlight"><span class="hc-ln">9</span>  <span class="hc-key">available</span>: <span class="hc-bool">true</span>,<span class="hc-cursor"></span></div>
+          <div class="hc-line"><span class="hc-ln">10</span>  <span class="hc-fn">contact</span>() {</div>
+          <div class="hc-line"><span class="hc-ln">11</span>    <span class="hc-kw">return</span> <span class="hc-str">"Disponible"</span>;</div>
+          <div class="hc-line"><span class="hc-ln">12</span>  }</div>
+          <div class="hc-line"><span class="hc-ln">13</span>};</div>
+          <div class="hc-line"><span class="hc-ln">14</span></div>
+          <div class="hc-line"><span class="hc-ln">15</span><span class="hc-comment">// ✓ Abierta a proyectos</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PERFIL -->
+  <section class="section" id="perfil">
+    <div class="container">
+      <p class="sec-label">02 — Perfil</p>
+      <h2 class="sec-title">Académico &amp; Profesional</h2>
+
+      <div class="two-col">
+        <div class="card">
+          <span class="material-symbols-outlined card-ico">school</span>
+          <h3>Formación</h3>
+          <strong>Universidad Nacional del Centro del Perú</strong>
+          <em>Ingeniería de Sistemas · 2022 – Actualidad</em>
+          <p>Programación, bases de datos, análisis de sistemas y desarrollo web aplicado.</p>
+        </div>
+
+        <div class="card">
+          <span class="material-symbols-outlined card-ico">workspace_premium</span>
+          <h3>Certificados &amp; Cursos</h3>
+          <ul class="cert-list">
+            <li><span class="cy">2024</span><div><strong>Global Technology Academy</strong><em>HTML, CSS, JavaScript, React</em></div></li>
+            <li><span class="cy">2024</span><div><strong>Udemy</strong><em>Python &amp; JavaScript Moderno</em></div></li>
+            <li><span class="cy">2023</span><div><strong>Congreso Macro Regional</strong><em>Ingeniería de Sistemas</em></div></li>
+            <li><span class="cy">2024</span><div><strong>Inglés</strong><em>Nivel Intermedio</em></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="sub-title">Stack &amp; Habilidades</h3>
+      <div class="skills-wrap cards-3">
+        <article class="skill-box">
+          <div class="skill-box-head">
+            <span class="material-symbols-outlined skill-box-ico">code</span>
+            <div>
+              <h3>Lenguajes</h3>
+              <p>Conocimiento técnico aplicado a proyectos web y de datos.</p>
+            </div>
+          </div>
+          <div class="skill-meters">
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>Python</span><strong>70%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 70%"></span></div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>JavaScript</span><strong>95%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 95%"></span></div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>HTML5</span><strong>100%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 100%"></span></div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>CSS3</span><strong>100%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 100%"></span></div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>SQL / MySQL</span><strong>75%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 75%"></span></div>
+            </div>
+            <div class="skill-meter">
+              <div class="skill-meter-top"><span>Node JS</span><strong>70%</strong></div>
+              <div class="skill-meter-bar"><span style="width: 70%"></span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-box">
+          <div class="skill-box-head">
+            <span class="material-symbols-outlined skill-box-ico">construction</span>
+            <div>
+              <h3>Herramientas</h3>
+              <p>Recursos que utilizo para diseñar, construir y organizar soluciones.</p>
+            </div>
+          </div>
+          <div class="skill-pill-group">
+            <div class="skill-pill">WordPress</div>
+            <div class="skill-pill">Power BI</div>
+            <div class="skill-pill">GitHub</div>
+            <div class="skill-pill">Excel</div>
+            <div class="skill-pill">Scraping</div>
+          </div>
+        </article>
+
+        <article class="skill-box">
+          <div class="skill-box-head">
+            <span class="material-symbols-outlined skill-box-ico">psychology</span>
+            <div>
+              <h3>Cualidades</h3>
+              <p>Fortalezas personales que aporto en el trabajo y en el aprendizaje continuo.</p>
+            </div>
+          </div>
+          <div class="soft-wrap qualities-wrap">
+            <span>Trabajo en equipo</span>
+            <span>Resolución de problemas</span>
+            <span>Proactividad</span>
+            <span>Organización</span>
+            <span>Adaptabilidad</span>
+            <span>Responsabilidad</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAYECTORIA -->
+  <section class="section sec-alt" id="trayectoria">
+    <div class="container">
+      <p class="sec-label">03 — Trayectoria</p>
+      <h2 class="sec-title">Experiencia</h2>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year">2025</div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div><h4>Practicante Preprofesional</h4><p class="tl-place">Oficina de TI · UNCP</p></div>
+              <span class="tl-badge">TI</span>
+            </div>
+            <ul class="tl-list">
+              <li>Rediseño de páginas web institucionales con WordPress y CSS</li>
+              <li>Automatización de descarga de documentos con Python</li>
+              <li>Revisión y detección de vulnerabilidades web</li>
+              <li>Publicación de resoluciones en plataformas digitales</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section" id="proyectos">
+    <div class="container">
+      <p class="sec-label">04 — Proyectos</p>
+      <h2 class="sec-title">Trabajos desarrollados</h2>
+
+      <div class="proj-grid">
+        <article class="proj-card span2">
+          <div class="proj-vis pv-intranet">
+            <span class="proj-tag">Institucional</span>
+            <span class="material-symbols-outlined proj-ico">domain</span>
+          </div>
+          <div class="proj-body">
+            <h3>Intranet de Tarma</h3>
+            <p>Sistema de intranet para gestión y comunicación interna, con acceso a documentos, noticias y recursos digitales.</p>
+            <div class="tech-row"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-vis pv-gesture">
+            <span class="proj-tag">ML / CV</span>
+            <span class="material-symbols-outlined proj-ico">neurology</span>
+          </div>
+          <div class="proj-body">
+            <h3>Reconocimiento de gestos – Columna lumbar</h3>
+            <p>Visión artificial para detectar posturas de la columna y prevenir lesiones en tiempo real.</p>
+            <div class="tech-row"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-vis pv-store">
+            <span class="proj-tag">E-commerce</span>
+            <span class="material-symbols-outlined proj-ico">shopping_cart</span>
+          </div>
+          <div class="proj-body">
+            <h3>App de tienda web</h3>
+            <p>Aplicación de comercio electrónico con catálogo de productos, carrito de compras y flujo de pedidos.</p>
+            <div class="tech-row"><span>React</span><span>JavaScript</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="proj-card span2">
+          <div class="proj-vis pv-web">
+            <span class="proj-tag">Institucional</span>
+            <span class="material-symbols-outlined proj-ico">language</span>
+          </div>
+          <div class="proj-body">
+            <h3>Rediseño web universitario</h3>
+            <p>Actualización visual y estructural de páginas institucionales mejorando navegación y accesibilidad.</p>
+            <div class="tech-row"><span>WordPress</span><span>CSS</span><span>UI/UX</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section sec-alt" id="contacto">
+    <div class="container">
+      <p class="sec-label">05 — Contacto</p>
+      <h2 class="sec-title">Trabajemos juntos</h2>
+
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p>¿Tienes un proyecto en mente? Me interesa participar en iniciativas de desarrollo web, automatización y análisis de datos.</p>
+          <ul class="ci-list">
+            <li><span class="material-symbols-outlined ci-ico">location_on</span><div><strong>Ubicación</strong><em>Huancayo, Perú</em></div></li>
+            <li><span class="material-symbols-outlined ci-ico">call</span><div><strong>Teléfono</strong><em>+51 956 929 287</em></div></li>
+            <li><span class="material-symbols-outlined ci-ico">mail</span><div><strong>Correo</strong><em>calderonleivaa@gmail.com</em></div></li>
+            <li>
+              <a href="https://github.com/AnnaOlenka" target="_blank" rel="noreferrer" class="ci-ico">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <div><strong>GitHub</strong><em>github.com/AnnaOlenka</em></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="fg"><label>Nombre</label><input type="text" placeholder="Tu nombre" required></div>
+            <div class="fg"><label>Correo</label><input type="email" placeholder="tu@correo.com" required></div>
+          </div>
+          <div class="fg"><label>Asunto</label><input type="text" placeholder="¿En qué puedo ayudarte?" required></div>
+          <div class="fg"><label>Mensaje</label><textarea rows="5" placeholder="Cuéntame sobre tu proyecto..." required></textarea></div>
+          <button type="submit" class="btn-primary form-btn">
+            Enviar mensaje
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div id="formFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Anna Olenka Calderon Leiva · Huancayo, Perú</p>
+  </footer>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

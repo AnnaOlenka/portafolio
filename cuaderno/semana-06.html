@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 06 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/shared.css">
+  <link rel="stylesheet" href="/assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="/index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="/index.html#inicio">Inicio</a>
+      <a href="/index.html#perfil">Perfil</a>
+      <a href="/index.html#trayectoria">Trayectoria</a>
+      <a href="/index.html#proyectos">Proyectos</a>
+      <a href="/cuaderno/index.html">Cuaderno</a>
+      <a href="/index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 06</p>
+      <h1 class="page-title">Eventos, APIs y Axios</h1>
+      <p>Manejo de interacción del usuario, consumo de datos externos y renderizado dinámico en aplicaciones React.</p>
+      <a class="back-link" href="/cuaderno/index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
+
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos con mis propias palabras</h2>
+          <ul class="topics-list">
+            <li>Se aprendió a gestionar eventos en React asociando funciones manejadoras a acciones del usuario como clics, cambios en inputs y envíos de formularios.</li>
+            <li>Se estudió el renderizado condicional, que permite mostrar u ocultar secciones de la interfaz según el estado o una condición, usando operadores ternarios y &&.</li>
+            <li>Se aplicó el renderizado iterativo con el método .map() para generar listas de elementos JSX a partir de un arreglo de datos, usando key como identificador único.</li>
+            <li>Se trabajó con formularios controlados en React, donde el estado del componente controla el valor de cada campo y permite validar o procesar los datos ingresados.</li>
+            <li>Se introdujo el Routing para gestionar la navegación entre distintas vistas de la aplicación sin recargar la página, usando React Router.</li>
+            <li>Se comprendió el modelo de promesas de JavaScript: objetos que representan una operación asíncrona que puede resolverse con éxito o rechazarse con un error.</li>
+            <li>Se aprendió la sintaxis async/await como forma más legible y directa de trabajar con promesas, evitando el encadenamiento de .then().</li>
+            <li>Se consumieron datos de una API pública usando fetch, procesando la respuesta con .json() e integrando los datos en el estado del componente.</li>
+            <li>Se estudió Axios como librería alternativa a fetch que simplifica las peticiones HTTP, maneja automáticamente la conversión de JSON y ofrece mejor manejo de errores.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-pink">Eventos</span>
+            <span class="tag-cyan">API REST</span>
+            <span class="tag-cyan">Axios</span>
+            <span class="tag-orange">Async/Await</span>
+            <span class="tag-orange">Promesas</span>
+            <span class="tag-blue">Routing</span>
+            <span class="tag-pink">Formularios</span>
+            <span class="tag-green">Renderizado iterativo</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <div class="lab-link-list">
+            <a class="lab-pdf-card" href="https://drive.google.com/file/d/1RW0a11TMpio2-fIacPsd3SMH9VsR4uhl/view?usp=sharing" target="_blank" rel="noreferrer">
+              <span class="material-symbols-outlined">picture_as_pdf</span>
+              <div>
+                <strong>Práctica 06-01</strong>
+                <p>Eventos, Routing, Formularios y APIs con Axios</p>
+              </div>
+              <span class="material-symbols-outlined">open_in_new</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Esta semana fue clave para entender cómo las aplicaciones React se conectan con el mundo exterior. Consumir datos de una API y mostrarlos dinámicamente en la interfaz es una de las tareas más comunes en el desarrollo frontend, y aprender a hacerlo con fetch y Axios abre muchas posibilidades.</p>
+        <p>El manejo de eventos y el renderizado condicional me permitió construir interfaces que responden al usuario de forma intuitiva. Comprender la diferencia entre promesas y async/await también fue importante para escribir código asíncrono más claro y sin errores difíciles de rastrear.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 06</p></footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
