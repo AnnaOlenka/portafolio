@@ -159,6 +159,7 @@
   border: 1px solid var(--border);
   border-radius: var(--r);
   padding: 26px;
+  min-width: 0;
 }
 
 .week-block h2,
@@ -173,6 +174,8 @@
 .topics-list li {
   color: var(--light);
   font-size: 0.94rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 .reflection-card p,
@@ -357,10 +360,15 @@
 
 @media (max-width: 600px) {
   .notebook-section {
-    padding: 32px clamp(20px, 5vw, 60px) 56px;
+    padding: 32px clamp(16px, 4vw, 20px) 56px;
   }
 
   .week-grid {
     grid-template-columns: 1fr;
+  }
+
+  .week-block,
+  .reflection-card {
+    padding: 18px;
   }
 }
