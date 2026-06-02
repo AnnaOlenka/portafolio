@@ -284,11 +284,18 @@
   font-size: 2rem;
 }
 
+.lab-pdf-card > div {
+  min-width: 0;
+}
+
 .lab-pdf-card strong {
   display: block;
   color: var(--light);
   font-size: 0.98rem;
   margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .lab-pdf-card p {
@@ -296,6 +303,9 @@
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .lab-link-list {
@@ -334,11 +344,18 @@
   font-size: 2rem;
 }
 
+.lab-link-card > div {
+  min-width: 0;
+}
+
 .lab-link-card strong {
   display: block;
   color: var(--light);
   font-size: 0.98rem;
   margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .lab-link-card p {
@@ -346,6 +363,9 @@
   color: var(--muted);
   font-size: 0.88rem;
   line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 @media (max-width: 920px) {
