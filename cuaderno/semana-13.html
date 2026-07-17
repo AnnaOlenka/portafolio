@@ -1,3 +1,86 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Semana 13 | Cuaderno</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet"><link rel="stylesheet" href="../assets/css/shared.css"><link rel="stylesheet" href="../assets/css/notebook.css"></head><body><nav class="nav" id="nav"><a class="nav-logo" href="../index.html">AO.</a><div class="nav-links" id="navLinks"><a href="../index.html#inicio">Inicio</a><a href="../index.html#perfil">Perfil</a><a href="../index.html#trayectoria">Trayectoria</a><a href="../index.html#proyectos">Proyectos</a><a href="index.html">Cuaderno</a><a href="../index.html#contacto">Contacto</a></div><button class="nav-burger" id="burger" aria-label="Men�"><span></span><span></span><span></span></button></nav><section class="page-hero"><div class="container"><p class="sec-label">Semana 13</p><h1 class="page-title">Power BI y visualizaci�n</h1><p>Presentaci�n de datos mediante gr�ficos y paneles para interpretar mejor la informaci�n.</p><a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a></div></section><section class="notebook-section"><div class="container"><div class="week-layout"><article class="week-block"><h2>Temas aprendidos</h2><ul class="topics-list"><li>Visualizar datos ayuda a encontrar patrones y resumir informaci�n compleja de forma comprensible.</li><li>Un panel bien dise�ado debe ser claro, directo y enfocado en preguntas concretas.</li><li>Antes de graficar, es necesario ordenar y limpiar los datos para obtener resultados confiables.</li></ul><div class="week-meta"><span>Power BI</span><span>Dashboard</span><span>Datos</span></div></article><aside class="week-block"><h2>Ejercicios de laboratorio</h2><ul class="lab-results"><li>Creaci�n de gr�ficos de barras, tablas din�micas e indicadores simples.</li><li>Dise�o de un panel para mostrar informaci�n resumida.</li><li>Resultado: comprend� c�mo los datos pueden comunicar mejor mediante recursos visuales.</li></ul></aside></div><article class="reflection-card"><h2>Reflexi�n</h2><p>Me di cuenta de que analizar datos tambi�n implica contar una historia clara. Un buen tablero puede ahorrar tiempo y facilitar la toma de decisiones.</p></article></div></section><footer class="footer"><p>� 2025 Anna Olenka Calderon Leiva � Semana 13</p></footer><script src="../assets/js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 13 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/shared.css">
+  <link rel="stylesheet" href="../assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="../index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="../index.html#inicio">Inicio</a>
+      <a href="../index.html#perfil">Perfil</a>
+      <a href="../index.html#trayectoria">Trayectoria</a>
+      <a href="../index.html#proyectos">Proyectos</a>
+      <a href="index.html">Cuaderno</a>
+      <a href="../index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
 
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 13</p>
+      <h1 class="page-title">APIs RESTful con Django</h1>
+      <p>Diseño e implementación de APIs RESTful: serialización de modelos, filtrado, paginación, ruteadores, AJAX, CSRF y CORS.</p>
+      <a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
 
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos</h2>
+          <ul class="topics-list">
+            <li>Se introdujo el concepto de REST (Representational State Transfer) como estilo arquitectónico para diseñar APIs web escalables e interoperables.</li>
+            <li>Se estudió el diseño de APIs de Hipermedios y el estándar HATEOAS para enriquecer las respuestas con enlaces de navegación entre recursos.</li>
+            <li>Se aprendió a serializar modelos Django y otras fuentes de datos usando Django REST Framework (DRF) para convertir objetos Python en JSON y viceversa.</li>
+            <li>Se implementó filtrado de resultados, paginación de respuestas y límites temporales de uso (throttling) en los endpoints de la API.</li>
+            <li>Se utilizaron ViewSets y Routers de DRF para organizar automáticamente los endpoints REST de forma consistente y reducir la repetición de código.</li>
+            <li>Se trabajó con AJAX para consumir los endpoints de la API desde el cliente sin recargar la página.</li>
+            <li>Se configuraron medidas de seguridad: protección CSRF para solicitudes de formulario y políticas CORS para controlar el acceso a la API desde dominios externos.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-blue">REST</span>
+            <span class="tag-green">Django REST Framework</span>
+            <span class="tag-purple">Serialización</span>
+            <span class="tag-orange">CORS</span>
+            <span class="tag-cyan">CSRF</span>
+            <span class="tag-yellow">Paginación</span>
+            <span class="tag-blue">AJAX</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <a class="lab-pdf-card" href="https://drive.google.com/file/d/1lqSJmtx5eDeca_AyAO3Oc2X-rvbaZzfR/view?usp=sharing" target="_blank" rel="noreferrer">
+            <span class="material-symbols-outlined">picture_as_pdf</span>
+            <div>
+              <strong>Practica_Lab_Semana_13.pdf</strong>
+              <p>Laboratorio 13: Desarrollo de un sistema web backend con API RESTful</p>
+            </div>
+            <span class="material-symbols-outlined">open_in_new</span>
+          </a>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Las APIs RESTful son el puente entre el backend y cualquier cliente moderno, ya sea una aplicación web en React, una app móvil o un servicio externo. Aprender a diseñarlas correctamente con Django REST Framework mostró cuán eficiente puede ser el desarrollo cuando se usan las herramientas adecuadas.</p>
+        <p>Configurar CORS y CSRF fue un recordatorio importante de que la seguridad debe estar presente desde el diseño de la API, no como un añadido posterior. Estas semanas de Django han conectado todos los conocimientos previos del curso en una sola aplicación fullstack.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 13</p></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,3 +1,86 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Semana 14 | Cuaderno</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet"><link rel="stylesheet" href="../assets/css/shared.css"><link rel="stylesheet" href="../assets/css/notebook.css"></head><body><nav class="nav" id="nav"><a class="nav-logo" href="../index.html">AO.</a><div class="nav-links" id="navLinks"><a href="../index.html#inicio">Inicio</a><a href="../index.html#perfil">Perfil</a><a href="../index.html#trayectoria">Trayectoria</a><a href="../index.html#proyectos">Proyectos</a><a href="index.html">Cuaderno</a><a href="../index.html#contacto">Contacto</a></div><button class="nav-burger" id="burger" aria-label="Men�"><span></span><span></span><span></span></button></nav><section class="page-hero"><div class="container"><p class="sec-label">Semana 14</p><h1 class="page-title">APIs e integraci�n</h1><p>Consulta e intercambio de datos entre sistemas mediante servicios estructurados.</p><a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a></div></section><section class="notebook-section"><div class="container"><div class="week-layout"><article class="week-block"><h2>Temas aprendidos</h2><ul class="topics-list"><li>Una API permite que distintas aplicaciones compartan informaci�n de manera ordenada.</li><li>JSON es un formato muy usado para enviar y recibir datos entre servicios.</li><li>Consumir datos externos abre la posibilidad de enriquecer aplicaciones con informaci�n actualizada.</li></ul><div class="week-meta"><span>API</span><span>JSON</span><span>Integraci�n</span></div></article><aside class="week-block"><h2>Ejercicios de laboratorio</h2><ul class="lab-results"><li>Prueba de consumo de datos desde un servicio externo.</li><li>Visualizaci�n de resultados en una interfaz b�sica.</li><li>Resultado: entend� mejor c�mo conectar una p�gina con fuentes externas de informaci�n.</li></ul></aside></div><article class="reflection-card"><h2>Reflexi�n</h2><p>Esta semana me mostr� c�mo las aplicaciones se vuelven m�s potentes cuando se integran con otros servicios. Fue un paso importante para entender sistemas m�s completos.</p></article></div></section><footer class="footer"><p>� 2025 Anna Olenka Calderon Leiva � Semana 14</p></footer><script src="../assets/js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 14 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/shared.css">
+  <link rel="stylesheet" href="../assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="../index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="../index.html#inicio">Inicio</a>
+      <a href="../index.html#perfil">Perfil</a>
+      <a href="../index.html#trayectoria">Trayectoria</a>
+      <a href="../index.html#proyectos">Proyectos</a>
+      <a href="index.html">Cuaderno</a>
+      <a href="../index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
 
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 14</p>
+      <h1 class="page-title">Microservicios en Django</h1>
+      <p>Arquitectura de microservicios, diseño y construcción con Django, comunicación entre servicios, Docker, Kubernetes y monitoreo.</p>
+      <a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
 
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos</h2>
+          <ul class="topics-list">
+            <li>Se introdujo el concepto de microservicios como alternativa a la arquitectura monolítica, dividiendo una aplicación en servicios pequeños, independientes y desplegables por separado.</li>
+            <li>Se configuró la arquitectura de microservicios en un proyecto Django, estableciendo la estructura de carpetas y servicios.</li>
+            <li>Se diseñó y construyó un primer microservicio con Django, exponiendo su funcionalidad a través de una API REST.</li>
+            <li>Se implementó la comunicación entre microservicios mediante llamadas HTTP y el uso de endpoints entre servicios.</li>
+            <li>Se gestionaron bases de datos en un entorno de microservicios, comprendiendo los desafíos de la consistencia de datos distribuidos.</li>
+            <li>Se contenerizaron los microservicios con Docker, creando imágenes y contenedores para cada servicio.</li>
+            <li>Se introdujo Kubernetes como sistema de orquestación de contenedores para desplegar, escalar y administrar los microservicios de forma automatizada.</li>
+            <li>Se aplicaron medidas de protección y seguridad entre microservicios, y se configuró el monitoreo y escalado automático.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-blue">Microservicios</span>
+            <span class="tag-orange">Docker</span>
+            <span class="tag-purple">Kubernetes</span>
+            <span class="tag-green">Django</span>
+            <span class="tag-cyan">Arquitectura</span>
+            <span class="tag-yellow">Escalado</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <a class="lab-pdf-card" href="https://drive.google.com/file/d/1dxX3nx8jVMHub4qo_QWPRq36De4HcjKm/view?usp=sharing" target="_blank" rel="noreferrer">
+            <span class="material-symbols-outlined">picture_as_pdf</span>
+            <div>
+              <strong>Practica_Lab_Semana_14.pdf</strong>
+              <p>Laboratorio 14: Consumo del Microservicio</p>
+            </div>
+            <span class="material-symbols-outlined">open_in_new</span>
+          </a>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Los microservicios representan una forma avanzada de pensar en el diseño de software: en lugar de un sistema gigante e interdependiente, se construyen piezas pequeñas que colaboran entre sí. Esto trae muchas ventajas en escalabilidad y mantenimiento, pero también nuevos retos en comunicación y consistencia.</p>
+        <p>Docker y Kubernetes fueron las herramientas que más impresionaron de esta semana, ya que permiten desplegar y escalar aplicaciones de forma reproducible y controlada. Estas tecnologías son hoy en día estándar en la industria y conocerlas marca una diferencia importante en el perfil de cualquier desarrollador backend.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 14</p></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

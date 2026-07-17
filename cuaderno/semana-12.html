@@ -1,3 +1,86 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Semana 12 | Cuaderno</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet"><link rel="stylesheet" href="../assets/css/shared.css"><link rel="stylesheet" href="../assets/css/notebook.css"></head><body><nav class="nav" id="nav"><a class="nav-logo" href="../index.html">AO.</a><div class="nav-links" id="navLinks"><a href="../index.html#inicio">Inicio</a><a href="../index.html#perfil">Perfil</a><a href="../index.html#trayectoria">Trayectoria</a><a href="../index.html#proyectos">Proyectos</a><a href="index.html">Cuaderno</a><a href="../index.html#contacto">Contacto</a></div><button class="nav-burger" id="burger" aria-label="Men�"><span></span><span></span><span></span></button></nav><section class="page-hero"><div class="container"><p class="sec-label">Semana 12</p><h1 class="page-title">Seguridad web b�sica</h1><p>Buenas pr�cticas para identificar riesgos y proteger mejor el contenido y funcionamiento de un sitio.</p><a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a></div></section><section class="notebook-section"><div class="container"><div class="week-layout"><article class="week-block"><h2>Temas aprendidos</h2><ul class="topics-list"><li>La seguridad web consiste en prevenir accesos no deseados, vulnerabilidades y contenido malicioso.</li><li>Actualizar sistemas y revisar archivos sospechosos reduce riesgos en un sitio institucional.</li><li>La prevenci�n es importante porque los problemas de seguridad afectan confianza y disponibilidad.</li></ul><div class="week-meta"><span>Seguridad</span><span>Buenas pr�cticas</span><span>Revisi�n</span></div></article><aside class="week-block"><h2>Ejercicios de laboratorio</h2><ul class="lab-results"><li>Inspecci�n b�sica de archivos y estructuras web para detectar anomal�as.</li><li>Revisi�n de permisos y mantenimiento preventivo de contenidos.</li><li>Resultado: reforc� una visi�n m�s cr�tica sobre el cuidado de los sitios web.</li></ul></aside></div><article class="reflection-card"><h2>Reflexi�n</h2><p>Aprend� que la seguridad no debe verse como algo secundario. Incluso cambios peque�os y revisiones peri�dicas pueden evitar problemas mayores en una plataforma web.</p></article></div></section><footer class="footer"><p>� 2025 Anna Olenka Calderon Leiva � Semana 12</p></footer><script src="../assets/js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semana 12 | Cuaderno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/shared.css">
+  <link rel="stylesheet" href="../assets/css/notebook.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a class="nav-logo" href="../index.html">AO.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="../index.html#inicio">Inicio</a>
+      <a href="../index.html#perfil">Perfil</a>
+      <a href="../index.html#trayectoria">Trayectoria</a>
+      <a href="../index.html#proyectos">Proyectos</a>
+      <a href="index.html">Cuaderno</a>
+      <a href="../index.html#contacto">Contacto</a>
+    </div>
+    <button class="nav-burger" id="burger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
 
+  <section class="page-hero">
+    <div class="container">
+      <p class="sec-label">Semana 12</p>
+      <h1 class="page-title">Django Admin y Formularios</h1>
+      <p>Creación de formularios con validación, administración del sitio con Django Admin, middleware y gestión de sesiones de usuario.</p>
+      <a class="back-link" href="index.html"><span class="material-symbols-outlined">arrow_back</span>Volver al cuaderno</a>
+    </div>
+  </section>
 
+  <section class="notebook-section">
+    <div class="container">
+      <div class="week-layout">
+        <article class="week-block">
+          <h2>Temas aprendidos</h2>
+          <ul class="topics-list">
+            <li>Se aprendió a crear formularios en Django usando la clase Form y ModelForm, generando plantillas de formulario reutilizables vinculadas a modelos.</li>
+            <li>Se implementó la validación y sanitización de datos mediante el método clean() y validadores personalizados para garantizar la integridad de la información ingresada.</li>
+            <li>Se introdujo Django Admin como panel de administración integrado que permite gestionar los datos del sistema sin escribir código adicional.</li>
+            <li>Se realizó la personalización básica del Admin: registro de modelos con admin.site.register() y uso de ModelAdmin para configurar columnas, filtros y búsquedas.</li>
+            <li>Se crearon campos calculados y formularios personalizados directamente desde la interfaz de Django Admin.</li>
+            <li>Se comprendió el concepto de Middleware como capa intermedia en el ciclo de solicitud/respuesta, y su rol para añadir funcionalidades transversales como seguridad o logging.</li>
+            <li>Se implementó el manejo de sesiones en Django para mantener el estado del usuario entre distintas solicitudes HTTP.</li>
+            <li>Se trabajó con el sistema de autenticación y autorización integrado de Django: login, logout y control de permisos por usuario.</li>
+          </ul>
+          <div class="week-meta">
+            <span class="tag-green">Django</span>
+            <span class="tag-blue">Formularios</span>
+            <span class="tag-purple">Django Admin</span>
+            <span class="tag-orange">Middleware</span>
+            <span class="tag-cyan">Sesiones</span>
+            <span class="tag-yellow">Autenticación</span>
+          </div>
+        </article>
+
+        <aside class="week-block">
+          <h2>Prácticas de laboratorio</h2>
+          <a class="lab-pdf-card" href="https://drive.google.com/file/d/1uCzZYUyeLAumIRza7GTPvdZMLMYPsanP/view?usp=sharing" target="_blank" rel="noreferrer">
+            <span class="material-symbols-outlined">picture_as_pdf</span>
+            <div>
+              <strong>Practica_Lab_Semana_12.pdf</strong>
+              <p>Laboratorio 12: Desarrollo de un sistema web backend</p>
+            </div>
+            <span class="material-symbols-outlined">open_in_new</span>
+          </a>
+        </aside>
+      </div>
+
+      <article class="reflection-card">
+        <h2>Reflexión</h2>
+        <p>Django Admin fue una de las características más sorprendentes del framework: en pocos pasos se tiene un panel de gestión completo y seguro, lo que ahorra mucho tiempo en proyectos reales. Entender cómo registrar y personalizar modelos en el Admin amplía enormemente las posibilidades de administración del sistema.</p>
+        <p>Aprender sobre sesiones y autenticación completó la visión de cómo una aplicación web gestiona la identidad de sus usuarios, un componente fundamental en cualquier sistema que maneje datos personales o privados.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="footer"><p>© 2025 Anna Olenka Calderon Leiva · Semana 12</p></footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
